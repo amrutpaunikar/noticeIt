@@ -5,7 +5,6 @@ This package controls `turtlesim` to draw shapes.
 ## 1) Setup (new terminal)
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 colcon build --packages-select turtle_shapes
 source install/setup.bash
@@ -16,7 +15,6 @@ source install/setup.bash
 Open terminal 1:
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run turtlesim turtlesim_node
@@ -25,7 +23,6 @@ ros2 run turtlesim turtlesim_node
 Open terminal 2:
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run turtle_shapes task_shapes
@@ -36,7 +33,6 @@ ros2 run turtle_shapes task_shapes
 Make sure `turtlesim_node` is running, then:
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run turtle_shapes task_shapes_free
@@ -45,7 +41,6 @@ ros2 run turtle_shapes task_shapes_free
 ## 4) Teleop only (optional)
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 run turtlesim turtle_teleop_key
@@ -60,7 +55,6 @@ Starts:
 - `task_shapes` after 5 seconds
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 launch turtle_shapes task_shapes_launch.py
@@ -72,7 +66,6 @@ Starts:
 - `task_shapes_free` after 2 seconds
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 ros2 launch turtle_shapes task_shapes_free_launch.py
@@ -81,7 +74,6 @@ ros2 launch turtle_shapes task_shapes_free_launch.py
 ## 6) Rebuild after code changes
 
 ```bash
-cd /home/amrut/task
 source /opt/ros/humble/setup.bash
 colcon build --packages-select turtle_shapes
 source install/setup.bash
